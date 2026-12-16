@@ -5,15 +5,15 @@ Painel em um único arquivo HTML para consultar os relatórios de avaliação ge
 ## Como usar
 
 1. Abra o `index.html` no **Google Chrome** ou no **Microsoft Edge**, seja com dois cliques no arquivo ou pelo endereço do GitHub Pages.
-2. Clique em **⭱ Importar relatório** e escolha a planilha do PROMEBO em `.xlsx`.
-3. A Central reconhece o tipo de relatório e a raça e abre o painel certo.
-4. Clique em **❓ Como usar**, na barra de cima, para ver o guia passo a passo com imagens.
+2. Na tela inicial, clique em **Escolher planilha (.xlsx)** ou arraste o arquivo para o quadro. Com um relatório já aberto, use **⭱ Importar relatório**, na barra de cima.
+3. A Central reconhece o tipo de relatório, a raça e o criador e abre a tela certa. Um relatório de animais e um de Ventres podem ficar abertos juntos; alterne pelos botões da barra de cima.
+4. Na primeira vez, o guia **Como usar** abre sozinho e mostra uma parte por vez (◀ Anterior / Próximo ▶). Pode ser fechado a qualquer momento e reaberto pelo botão **❓ Como usar**, na barra de cima.
 
 > A planilha deve ser usada como foi exportada pelo PROMEBO, sem mudar as colunas.
 
 ## Relatórios aceitos
 
-| Painel | Tipos de relatório |
+| Tela | Tipos de relatório |
 |---|---|
 | **Desmama · Sobreano · Completo** | Desmama, Sobreano, Sobreano com Ultrassom, Completo |
 | **Ventres** | Ventres Ativos Completo, Ventres Geral Completo |
@@ -22,8 +22,8 @@ Testado com Aberdeen Angus, Braford, Hereford, Devon e Charolês. A pelagem (pre
 
 ## Funcionalidades
 
-**Painel Desmama · Sobreano · Completo**
-- **Seleção por Percentual:** separa os melhores animais em uma característica ou índice (top 10%, 20%, 30%…), com filtros de sexo, geração e pelagem.
+**Relatórios de animais (Desmama, Sobreano, Completo)**
+- **Seleção por Percentual:** separa os melhores animais em uma característica ou índice (top 10%, 20%, 30%…), com filtros de sexo, geração e pelagem. A seleção pode ser exportada em **PDF ou Excel**, escolhendo as colunas (dados do animal, índices, características, acurácia).
 - **Ficha e Comparação:**
   - lista com busca e filtros (sexo, pelagem, selo, geração, grupo);
   - marcação ★ dos animais que entraram na seleção por percentual;
@@ -32,8 +32,8 @@ Testado com Aberdeen Angus, Braford, Hereford, Devon e Charolês. A pelagem (pre
 - **Selos:** imagens dos selos que o animal possui no relatório (Qualidade de Carne, Performance, Adaptação, Beef on Dairy Holandês e Jersey).
 - **Médias por Touro Pai, Visão Geral e Tabela Completa:** tabela com grupos de animais e exportação para Excel e PDF.
 
-**Painel Ventres**
-- Indicadores do plantel e seções: Ficha e Comparação, Tabela Completa, Estrutura do Plantel, Índices Genéticos, Correlação e Genealogia, Destaques.
+**Relatórios de Ventres**
+- Indicadores do plantel e seções: Ficha e Comparação, Tabela Completa, Estrutura do Plantel (nascimentos por ano, pelagem e touros pai mais utilizados), Índices Genéticos e Destaques.
 - Ficha da fêmea com dados gerais e histórico reprodutivo.
 
 **Leitura do percentil:** quanto menor, melhor. As cores seguem a escala
